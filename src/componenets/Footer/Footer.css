@@ -1,0 +1,130 @@
+/* =================== Footer Base Styles =================== */
+.footer {
+  background: #111;
+  color: #ddd;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap; /* allow items to wrap on smaller screens */
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* =================== Footer Columns =================== */
+.footer-about,
+.footer-links,
+.footer-contact {
+  flex: 1;
+  min-width: 250px;
+  margin: 20px;
+}
+
+.footer-about h2,
+.footer-links h3,
+.footer-contact h3 {
+  color: #fff;
+}
+
+/* Footer links */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #00bcd4;
+}
+
+/* Contact info */
+.footer-contact p {
+  margin: 5px 0;
+}
+
+/* Social icons */
+.social-icons a {
+  margin-right: 10px;
+  color: #ddd;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00bcd4;
+}
+
+/* Footer bottom text */
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  margin-top: 20px;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+/* =================== Responsive =================== */
+
+/* Tablet (max-width 1024px) */
+@media (max-width: 1024px) {
+  .footer-container {
+    justify-content: center;
+  }
+
+  .footer-about,
+  .footer-links,
+  .footer-contact {
+    margin: 15px;
+    min-width: 200px;
+  }
+}
+
+/* Mobile (max-width 768px) */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-about,
+  .footer-links,
+  .footer-contact {
+    margin: 10px 0;
+  }
+
+  .social-icons a {
+    font-size: 18px;
+    margin: 5px;
+  }
+}
+
+/* Extra small mobile (max-width 480px) */
+@media (max-width: 480px) {
+  .footer {
+    padding: 30px 15px;
+  }
+
+  .footer-links ul li,
+  .footer-contact p {
+    font-size: 0.9rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.8rem;
+  }
+}

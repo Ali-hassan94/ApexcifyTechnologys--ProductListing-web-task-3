@@ -1,0 +1,162 @@
+/* ================= Global Styles ================= */
+* {
+  box-sizing: border-box; /* include padding/border in element width */
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden; /* remove horizontal scroll */
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+/* ================= Container ================= */
+.product-listing-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+/* ================= Heading ================= */
+.product-listing-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #222;
+}
+
+/* ================= Filter Section ================= */
+.filter-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-section label {
+  font-weight: bold;
+}
+
+.filter-section select {
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  min-width: 120px;
+}
+
+/* ================= Product Grid ================= */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  width: 100%;
+}
+
+/* ================= Product Card ================= */
+.product-card {
+  width: 100%;
+  max-width: 250px;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  margin: 10px 0 5px;
+  text-align: center;
+}
+
+.product-card p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 2px 0;
+  text-align: center;
+}
+
+/* ================= Pagination Buttons ================= */
+.pagination-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.pagination-buttons button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination-buttons button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.pagination-buttons button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+/* ================= Responsive Styles ================= */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .product-card img {
+    height: 180px;
+  }
+
+  .product-card {
+    max-width: 220px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .product-card img {
+    height: 150px;
+  }
+
+  .product-card {
+    max-width: 100%;
+  }
+
+  .filter-section {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .pagination-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,176 @@
+/* ================== Global Nav Styles ================== */
+.nav {
+  width: 100%;
+  background-color: rgb(19, 19, 19);
+  color: white;
+  font-family: Arial, sans-serif;
+  position: relative;
+  z-index: 100;
+}
+
+/* Top nav (logo + search + cart) */
+.top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  flex-wrap: wrap; /* allow wrapping on small screens */
+  gap: 10px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  gap: 8px;
+}
+
+/* Search box */
+.search-box {
+  flex: 1;
+  max-width: 400px;
+  display: flex;
+  margin: 0 20px;
+  border-radius: 5px;
+  overflow: hidden;
+  min-width: 150px; /* prevent shrinking too much */
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  background: rgb(28, 43, 55);
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Cart box */
+.cart-box {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.cart-box span {
+  background: crimson;
+  padding: 2px 7px;
+  border-radius: 50%;
+  font-size: 14px;
+  color: white;
+}
+
+/* ================== Bottom Nav ================== */
+.bottom-nav {
+  background-color: rgb(28, 43, 55);
+  width: 100%;
+}
+
+.bottom-nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 10px 0;
+}
+
+.bottom-nav li {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.bottom-nav li:hover {
+  color: crimson;
+}
+
+.bottom-nav a {
+  text-decoration: none; /* remove underline */
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.bottom-nav a:hover {
+  color: crimson;
+}
+
+/* ================== Hamburger Menu Icon ================== */
+.menu-icon {
+  display: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* ================== Responsive Styles ================== */
+
+/* Tablet & Mobile */
+@media (max-width: 1024px) {
+  .search-box {
+    max-width: 250px;
+    flex: 1 1 200px;
+    margin: 0 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .top-nav {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .search-box {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  .bottom-nav {
+    display: none; /* hide menu initially */
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+    background-color: rgb(28, 43, 55);
+    position: absolute;
+    top: 100%;
+    left: 0;
+  }
+
+  .bottom-nav.open {
+    display: flex; /* show menu when open */
+  }
+
+  .bottom-nav ul {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 0;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+
+/* Mobile Extra Small */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  .cart-box {
+    font-size: 18px;
+  }
+
+  .bottom-nav ul {
+    gap: 10px;
+  }
+}

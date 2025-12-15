@@ -1,0 +1,59 @@
+/* src/pages/Cart/Cart.css */
+
+.cart-container {
+  padding: 1.5rem;
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  border-radius: 0.5rem;
+  width: 100%;
+  max-width: 400px;
+  margin: 2rem auto;
+}
+
+.cart-container h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.cart-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cart-container li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.cart-container li div h3 {
+  font-weight: 500;
+}
+
+.cart-container li div p {
+  color: #6b7280; /* gray-500 */
+}
+
+.cart-container li button {
+  color: #ef4444; /* red-500 */
+  font-weight: bold;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.cart-container li button:hover {
+  color: #b91c1c; /* red-700 */
+}
+
+.cart-total {
+  margin-top: 1.5rem;
+  border-top: 1px solid #d1d5db; /* gray-300 */
+  padding-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
